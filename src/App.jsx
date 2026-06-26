@@ -1,14 +1,8 @@
-import React from 'react'
-import QrCode from './Components/QrCode'
-import Qr from './Qr'
+import React from 'react';
+import QrGenerator from './features/qr-generator/components/QrGenerator';
 
 const App = () => {
-  return (
-    <>
-    <Qr />
-    {/* <QrCode/> */}
-    </>
-  )
-}
+  return <QrGenerator />;
+};
 
-export default App
+export default App;
